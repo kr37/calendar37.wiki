@@ -5,7 +5,7 @@ You can view the default template at `craft/plugins/calendar37/templates/_calend
 
 ## How to override the default template
 
-Create your twig template as `craft/templates/_calendarOneDay.html`
+Create your twig template as `craft/templates/_calendarOneDay.html`  If that file exists, it will be used.
 
 ## Optimizing
 
